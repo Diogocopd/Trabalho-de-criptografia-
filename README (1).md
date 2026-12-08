@@ -8,10 +8,7 @@
 
 | Nome | RA |
 |------|----|
-| _(preencher)_ | _(preencher)_ |
-| _(preencher)_ | _(preencher)_ |
-| _(preencher)_ | _(preencher)_ |
-| _(preencher)_ | _(preencher)_ |
+Diogo mariano frança da silva 
 
 **Repositório GitHub:** _(colar o link aqui)_
 
